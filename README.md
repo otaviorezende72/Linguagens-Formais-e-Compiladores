@@ -59,4 +59,4 @@ tests/                    testes automatizados (unittest)
 
 ## Integrantes
 
-- _(preencher)_
+- Vitorio Simões, Gabriel Nascimento, Leonardo Trinks, João Victor Moreira Carilli, Jonathan Mickael Renz, Otávio Rezende da Silva, Guilherme Dutra Broquá, Samuel Rene Fischborn
