@@ -1,0 +1,17 @@
+name: Testes
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Dependência do Tkinter (só para os testes da interface)
+        run: sudo apt-get update && sudo apt-get install -y python3-tk xvfb
+      - name: Testes da lógica
+        run: python -m unittest discover -v
+      - name: Testes da interface (com tela virtual)
+        run: xvfb-run -a python -m unittest tests.test_gui -v
+        if: ${{ hashFiles('tests/test_gui.py') != '' }}
