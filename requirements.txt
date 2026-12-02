@@ -1,0 +1,2 @@
+# Nenhuma dependência externa: o projeto usa só a biblioteca padrão do Python
+# (Tkinter, unittest, dataclasses, re). Testado com Python 3.12.
